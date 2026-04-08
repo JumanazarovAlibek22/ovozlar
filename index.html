@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soundboard App - Ovozli Tugmalar</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎵 Soundboard App 🎵</h1>
+            <p class="subtitle">Ovoz tugmalarini bosing yoki klaviatura tugmalaridan foydalaning!</p>
+        </div>
+
+        <div class="controls">
+            <button class="theme-btn" id="themeToggle">🌙 Dark rejim</button>
+            <button class="stop-btn" id="stopAllBtn">⏹️ Barcha ovozlarni to'xtat</button>
+            <button class="record-btn" id="recordBtn">🎤 Ovoz yozish</button>
+        </div>
+
+        <div class="sound-grid" id="soundGrid"></div>
+
+        <div class="info-panel">
+            <h3>ℹ️ Ma'lumot</h3>
+            <div class="volume-control">
+                <span>🔊 Ovoz balandligi:</span>
+                <input type="range" id="volumeSlider" min="0" max="100" value="70">
+                <span id="volumeValue">70%</span>
+            </div>
+            <div class="status" id="status">
+                ✅ Tayyor. Tugmalarni bosing yoki klaviatura tugmalarini ishlating (A, S, D, F, G, H, J, K, L)
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
